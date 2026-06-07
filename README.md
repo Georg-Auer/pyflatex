@@ -1,5 +1,7 @@
 # pyflatex
 
+[![CI](https://github.com/USERNAME/pyflatex/actions/workflows/ci.yml/badge.svg)](https://github.com/USERNAME/pyflatex/actions/workflows/ci.yml)
+
 Unofficial Python client to export your **Flatex / flatexDEGIRO** securities
 transaction history (*Depotumsätze*) as CSV — no browser, no manual clicking.
 
