@@ -97,4 +97,5 @@ doesn't work, run with `-v` and open an issue with the (redacted) output.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Released into the public domain under [The Unlicense](LICENSE) — no copyright,
+no attribution required, use it however you like.

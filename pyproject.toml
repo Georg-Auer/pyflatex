@@ -8,12 +8,11 @@ version = "0.1.0"
 description = "Unofficial Python client to export Flatex (flatexDEGIRO) securities transaction history (Depotumsätze) as CSV."
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "MIT" }
-authors = [{ name = "pyflatex contributors" }]
+license = { text = "Unlicense" }
 keywords = ["flatex", "flatexdegiro", "broker", "depot", "transactions", "csv", "portfolio"]
 classifiers = [
   "Programming Language :: Python :: 3",
-  "License :: OSI Approved :: MIT License",
+  "License :: OSI Approved :: The Unlicense (Unlicense)",
   "Topic :: Office/Business :: Financial",
   "Development Status :: 4 - Beta",
 ]
