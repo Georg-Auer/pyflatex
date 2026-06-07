@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Never commit exported financial data, captures, or secrets
+*.csv
+*.har
+.env
+.env.*

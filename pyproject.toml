@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyflatex"
+version = "0.1.0"
+description = "Unofficial Python client to export Flatex (flatexDEGIRO) securities transaction history (Depotumsätze) as CSV."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "pyflatex contributors" }]
+keywords = ["flatex", "flatexdegiro", "broker", "depot", "transactions", "csv", "portfolio"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Office/Business :: Financial",
+  "Development Status :: 4 - Beta",
+]
+dependencies = ["requests>=2.28"]
+
+[project.optional-dependencies]
+keyring = ["keyring>=24.0"]
+
+[project.scripts]
+pyflatex = "pyflatex.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/USERNAME/pyflatex"
+Issues = "https://github.com/USERNAME/pyflatex/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
