@@ -26,8 +26,8 @@ keyring = ["keyring>=24.0"]
 pyflatex = "pyflatex.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/USERNAME/pyflatex"
-Issues = "https://github.com/USERNAME/pyflatex/issues"
+Homepage = "https://github.com/Georg-Auer/pyflatex"
+Issues = "https://github.com/Georg-Auer/pyflatex/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
